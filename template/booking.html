@@ -1,0 +1,57 @@
+{% extends 'base.html' %}
+{% block title %}
+Booking
+{% endblock %}
+
+{% block content %}
+
+
+<style>
+  .form-container {
+    width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    background: white;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    border-radius: 8px;
+    margin-top: 10px;
+  }
+
+  .form-container input,
+  .form-container select,
+  .form-container textarea {
+    width: 100% !important;
+  }
+
+  .form-container label {
+    display: block;
+    text-align: center;
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 5px;
+  }
+
+  button.btn-success {
+    width: 100%;
+  }
+</style>
+<h2 class="text-center mt-3">Bookings</h2>
+<div class="form-container mb-5 ">
+<h5 class="text-center mb-3">Enter Details for Booking</h5>
+
+  <form method="POST">
+    {% csrf_token %}
+    
+    {% for field in form %}
+      <div class="mb-3">
+        <label for="{{ field.id_for_label }}">
+          {{ field.label }}
+        </label>
+        {{ field }}
+      </div>
+    {% endfor %}
+    
+    <button type="submit" class="btn btn-success">Submit</button>
+  </form>
+</div>
+{% endblock %}

@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+
+{% block title %}
+About - Medicana Hospital
+{% endblock %}
+
+{% block content %}
+<div class="container my-5">
+  <div class="row justify-content-center">
+    <div class="col-md-10">
+      <div class="card shadow-sm p-4">
+        <h2 class="text-success text-center mb-4">About Medicana Hospital</h2>
+        <p class="fs-5">
+          Medicana Hospital is a state-of-the-art medical facility dedicated to providing exceptional healthcare services to our community. Our team of highly qualified doctors, nurses, and staff work around the clock to ensure the highest standards of patient care, safety, and comfort.
+        </p>
+
+        <p class="fs-5">
+          With modern technology, advanced treatment methods, and a patient-first approach, we offer comprehensive medical services across a wide range of specialties, including cardiology, orthopedics, neurology, pediatrics, and more.
+        </p>
+
+        <p class="fs-5">
+          At Medicana, we believe in compassionate care, ethical practices, and continuous improvement. We are committed to healing and hope — striving to be a hospital you can trust for life.
+        </p>
+
+        <div class="text-center mt-4">
+          <a href="{% url 'contact' %}" class="btn btn-success px-4">Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

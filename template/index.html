@@ -1,0 +1,71 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Home - Medicana Hospital{% endblock %}
+
+{% block content %}
+<style>
+  .home-section {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f8f9fa;
+  }
+
+  .bg-image-col {
+    background-image: url("{% static 'images/img4.jpg' %}");
+    background-size: cover;
+    background-position: center;
+    min-height: 400px;
+  }
+
+  @media (min-width: 768px) {
+    .bg-image-col {
+      min-height: 100vh;
+    }
+  }
+
+  .text-col {
+    padding: 40px 30px;
+  }
+
+  .text-col h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #198754; /* Bootstrap success green */
+  }
+
+  .text-col p {
+    font-size: 1.1rem;
+    margin-top: 1rem;
+    color: #333;
+  }
+
+  .text-col .btn {
+    margin-top: 1.5rem;
+    padding: 12px 30px;
+    font-size: 1.1rem;
+  }
+</style>
+
+<div class="container-fluid px-0">
+  <div class="row g-0">
+    <!-- Background Image Column -->
+    <div class="col-md-6 bg-image-col"></div>
+
+    <!-- Text Column -->
+    <div class="col-md-6 text-col d-flex flex-column justify-content-center">
+      <div class="p-4">
+        <h1>Welcome to Medicana Hospital</h1>
+        <p>
+          At Medicana Hospital, we are dedicated to delivering compassionate, high-quality healthcare to every patient.
+          Our state-of-the-art facilities and experienced medical professionals make us a trusted choice for your
+          family's medical needs.
+        </p>
+        <a href="{% url 'about' %}" class="btn btn-success">Learn More</a>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

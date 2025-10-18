@@ -1,0 +1,19 @@
+
+.navbar-nav li {
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.3s ease;
+}
+
+
+.navbar-nav li:hover {
+  border-bottom-color: #ffffff;;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+
+.navbar-nav .nav-link.active {
+  border-bottom: 3px solid #ffffff;  
+  font-weight: 600;
+  color: #fff !important;
+}

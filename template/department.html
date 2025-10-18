@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+{% block title %}
+Department
+{% endblock %}
+
+{% block content %}
+<div class=" bg-light">
+<h1 class="text-center py-4">Our Departments</h1>
+
+<div class="container">
+  <div class="row justify-content-center">
+    {% for d in dept %}
+    <div class="col-md-6 col-lg-5 mb-4">
+      <div class="card shadow-sm h-100">
+        <div class="card-body">
+          <h5 class="card-title">{{ d.dep_name }}</h5>
+          <p class="card-text">{{ d.dep_descripotion }}</p>
+          <a href="#" class="btn btn-success">Learn More</a>
+        </div>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</div>
+</div>
+{% endblock %}

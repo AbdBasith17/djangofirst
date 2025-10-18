@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+
+{% block title %}Booking Confirmation{% endblock %}
+
+{% block content %}
+<div class="container d-flex justify-content-center align-items-center" style="min-height: 80vh;">
+  <div class="card p-5 shadow-lg text-center">
+    <h2 class="text-success fw-bold mb-3">Booking Confirmed!</h2>
+    <p class="fs-5 mb-4">Thank you for booking your appointment with <strong>Medicana Hospital</strong>.</p>
+    
+    <div class="mb-4">
+      <i class="fas fa-check-circle fa-4x text-success"></i>
+    </div>
+
+    <p class="mb-4">You will receive a confirmation email shortly with your booking details.</p>
+
+    <a href="{% url 'home' %}" class="btn btn-success px-4">Return to Home</a>
+  </div>
+</div>
+{% endblock %}
